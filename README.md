@@ -49,24 +49,31 @@ Path: D:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\game\csgo
 Steam ID из событий GSI 76561199125691575
 Сделали клиент для получения данных
 Сделали парсеры на хабы (компепетит стата), на аккаунт (часы, эло, трастфактор), на общую стату
-
+    
     {
-      "steam_id": 76561199125691575,
-      "matches": 1279,
-      "wins": 645,
-      "loses": 634,
-      "win_rate": 50.4,
-      "kills": 12.71,
-      "deaths": 15.5,
-      "headshots": 40.6,
-      "kills_per_round": 0.58,
-      "elo": "1191",
-      "faceit_registration_date": "2021-03-27",
-      "lifetime_cs2_hours": "5786",
-      "hours_last_2_weeks": "97.1h",
-      "trust_steam": "68.0",
-      "trust_faceit": "100.0"
+        'steam_id': 76561199125691575, 
+        'nickname': 'zdeck', 
+        'avatar_url': 'https://distribution.faceit-cdn.net/images/f722509a-076a-48df-8c0a-c7d0cda7487d.jpg', 
+        'elo': 1244, 
+        'level': 6, 
+        'highest_elo': 1694, 
+        'lowest_elo': 773, 
+        'avg_elo': 1244, 
+        'matches': 1281, 
+        'wins': 647, 
+        'loses': 634, 
+        'win_rate': 50.5, 
+        'kills': 12.7, 
+        'deaths': 15.5, 
+        'headshots': 40.6, 
+        'kills_per_round': 0.58, 
+        'faceit_registration_date': '2021-03-27', 
+        'lifetime_cs2_hours': '5789', 
+        'hours_last_2_weeks': '94.8h', 
+        'trust_steam': '68.0', 
+        'trust_faceit': '100.0'
     }
+
 
 На некст разы:
 
